@@ -1,41 +1,96 @@
-# 💫 About Me:
-💻 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** con interés en el desarrollo de software, automatización de procesos, integración de sistemas e Inteligencia Artificial.
 
-🚀 Tengo experiencia práctica desarrollando soluciones con **Python, Java, Node.js, APIs REST, bases de datos, Git/GitHub, Linux y Docker**, combinando diferentes tecnologías para crear aplicaciones y automatizaciones orientadas a necesidades reales.
+# 👨‍💻 Mohcine Najm | Software Developer
 
-🤖 Durante mis prácticas como desarrollador participé en el desarrollo de un **asistente virtual para WhatsApp integrado con Odoo**, utilizando **Python, Node.js, Google Gemini, APIs y Docker** para automatizar consultas y procesos relacionados con clientes, pedidos y oportunidades comerciales.
+### Desarrollo de software · Backend · Automatización · Inteligencia Artificial
 
-🧠 También he desarrollado proyectos propios relacionados con **IA y automatización**. Entre ellos, un sistema en Python capaz de procesar documentos **PDF y TXT**, extraer información mediante la **API de Gemini**, validar los datos con **Pydantic**, aplicar reglas de decisión y almacenar los resultados en **SQLite**, con ejecución automática mediante **Cron en Linux**.
+Soy desarrollador de software con formación en Desarrollo de Aplicaciones Multiplataforma (DAM) y experiencia práctica en desarrollo de soluciones, integración de sistemas y automatización de procesos.
 
-🔧 Actualmente continúo desarrollando **MOHCINE-PC-MANAGER**, un proyecto en Java orientado al análisis y administración de sistemas, mientras sigo ampliando mis conocimientos en desarrollo backend, automatización, APIs e Inteligencia Artificial.
+Durante mi trayectoria formativa y práctica he trabajado con diferentes tecnologías para desarrollar aplicaciones, integrar servicios y resolver problemas mediante soluciones de software.
 
-💼 Mi experiencia profesional en **Amazon, IKEA, Correos Express, Fruselva y Kuehne+Nagel** me ha permitido desarrollar disciplina, responsabilidad, organización, trabajo en equipo y capacidad de adaptación a diferentes entornos.
+Actualmente curso el **Grado en Ingeniería Informática en la Universidad Isabel I**, mientras continúo desarrollando proyectos personales y ampliando mis conocimientos en tecnologías de desarrollo y automatización.
 
-📚 Soy una persona autodidacta, con interés constante por aprender nuevas tecnologías y convertir los conocimientos adquiridos en proyectos prácticos.
+## 🚀 Experiencia y proyectos
 
-🎯 **Objetivo profesional:** incorporarme como **Desarrollador Junior**, especialmente en áreas relacionadas con **backend, Python/Java, automatización, integración de sistemas e IA**, donde pueda aportar mis conocimientos y seguir creciendo profesionalmente.
+### Integración de sistemas y automatización empresarial
+Durante mis prácticas de desarrollo en SYNKIRIA participé en la creación de un asistente inteligente para WhatsApp integrado con Odoo y Google Gemini.
 
-📩 **Abierto a oportunidades profesionales, proyectos colaborativos y networking dentro del sector tecnológico.**
+- Integración de APIs de WhatsApp Business, Odoo y Google Gemini.
+- Automatización de consultas sobre clientes, oportunidades, pedidos y productos.
+- Desarrollo e integración de componentes con Python y Node.js.
+- Despliegue en Linux utilizando Docker y systemd.
 
+### Inteligencia artificial y procesamiento de información
+He desarrollado soluciones propias para automatizar la extracción y el procesamiento de información mediante modelos de lenguaje (LLM).
 
+- Extracción estructurada de información de documentos PDF y TXT.
+- Integración de Gemini API.
+- Validación de datos mediante Pydantic.
+- Almacenamiento y gestión de información con SQLite.
+- Aplicación de reglas de negocio y automatización de tareas en Linux.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Cazawitech) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]https://www.linkedin.com/in/mohcine-najm/) 
+## 🛠️ Tecnologías y herramientas
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mocinnajm&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mocinnajm&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mocinnajm&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Lenguajes de programación**
+- Python
+- Java
+- JavaScript
+- TypeScript
+- Kotlin
+- SQL
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mocinnajm&theme=flag-india&no-frame=false&no-bg=true&margin-w=4)
+**Backend e integración**
+- Node.js
+- APIs REST
+- Integración de servicios
+- Odoo API
+- Google Gemini API
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mocinnajm&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+**Bases de datos**
+- SQLite
+- MySQL
+- Firebase Firestore
 
----
-[![](https://visitcount.itsvg.in/api?id=mocinnajm&icon=0&color=0)](https://visitcount.itsvg.in)
+**Herramientas y entornos**
+- Git y GitHub
+- Linux
+- Docker
+- systemd
+- Android Studio
+- Visual Studio Code
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Tecnologías en desarrollo**
+- AWS y arquitecturas serverless
+- SAP ABAP y SAP BTP
+- Desarrollo con TypeScript
+
+## 📌 Proyectos destacados
+
+- [openclaw-whatsapp-bot](https://github.com/mocinnajm/openclaw-whatsapp-bot) — Asistente de IA para WhatsApp integrado con Odoo y Gemini.
+- [IA_Automation](https://github.com/mocinnajm/IA_Automation) — Automatización de extracción y procesamiento de información mediante IA, Pydantic y SQLite.
+- [aws-gemini-serverless-pipeline](https://github.com/mocinnajm/aws-gemini-serverless-pipeline) — Proyecto de integración de Gemini con tecnologías AWS y arquitectura serverless.
+- [MOHCINE-PC-MANAGER](https://github.com/mocinnajm/MOHCINE-PC-MANAGER) — Herramienta de administración y diagnóstico de equipos.
+- [sap-abap-learning-portfolio](https://github.com/mocinnajm/sap-abap-learning-portfolio) — Portfolio práctico de aprendizaje de SAP ABAP con Eclipse ADT y SAP BTP.
+
+## 🎓 Formación
+
+- **Grado en Ingeniería Informática** — Universidad Isabel I (en curso).
+  - 96 ECTS reconocidos.
+  - 36 ECTS actualmente matriculados.
+- **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** — iLERNA.
+- **Programa Universitario en Inteligencia Artificial** — Universidad Isabel I.
+- **Programa Universitario en Desarrollo de Software** — Universidad Isabel I.
+
+## 🌍 Idiomas
+
+- Árabe: nativo.
+- Español: avanzado.
+- Francés: avanzado.
+- Catalán: A2 certificado · Elemental 1 en curso.
+- Inglés: A2 certificado · B1 en curso.
+
+## 🤝 Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/mohcine-najm/)
+- [GitHub](https://github.com/mocinnajm)
+
+Abierto a oportunidades profesionales, colaboración en proyectos y nuevos retos relacionados con el desarrollo de software, backend, automatización e integración de inteligencia artificial.
